@@ -1,0 +1,31 @@
+import {Fragment,useContext,useEffect} from "react"
+import {Box as RadixThemesBox,Flex as RadixThemesFlex,Heading as RadixThemesHeading,Link as RadixThemesLink,Separator as RadixThemesSeparator,Text as RadixThemesText} from "@radix-ui/themes"
+import {Brain as LucideBrain,User as LucideUser} from "lucide-react"
+import {Link as ReactRouterLink} from "react-router"
+import {StateContexts} from "$/utils/context"
+import {jsx} from "@emotion/react"
+
+
+
+
+function Flex_962ae20dc3c84b608afb416f93cbd566 () {
+  const reflex___state____state__state___chat_state____chat_state = useContext(StateContexts.reflex___state____state__state___chat_state____chat_state)
+
+
+
+  return (
+    jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["width"] : "100%", ["maxWidth"] : "800px" }),direction:"column",gap:"4"},Array.prototype.map.call(reflex___state____state__state___chat_state____chat_state.history_rx_state_ ?? [],((item_rx_state_,index_e25520a460d35dcb011d65e758df9250)=>(jsx(RadixThemesBox,{css:({ ["background"] : "white", ["padding"] : "1.5em", ["borderRadius"] : "12px", ["border"] : "1px solid #eee", ["width"] : "100%" }),key:index_e25520a460d35dcb011d65e758df9250},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["alignItems"] : "start" }),direction:"column",gap:"2"},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",direction:"row",gap:"3"},jsx(LucideUser,{css:({ ["color"] : "#6C63FF" }),size:16},),jsx(RadixThemesText,{as:"p",css:({ ["fontWeight"] : "bold", ["color"] : "#1a1a2e" })},item_rx_state_?.at?.(0))),jsx(RadixThemesText,{as:"p",css:({ ["color"] : "gray", ["fontSize"] : "0.95em" })},item_rx_state_?.at?.(1))))))))
+  )
+}
+
+
+export default function Component() {
+
+
+
+
+
+  return (
+    jsx(Fragment,{},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["width"] : "100%", ["minHeight"] : "100vh", ["background"] : "#f8f9ff" }),direction:"column",gap:"0"},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["width"] : "100%", ["padding"] : "1em 2em", ["background"] : "white", ["borderBottom"] : "1px solid #eee", ["position"] : "sticky", ["top"] : "0", ["zIndex"] : "100" }),direction:"row",gap:"3"},jsx(RadixThemesFlex,{align:"center",className:"rx-Stack",direction:"row",gap:"2"},jsx(LucideBrain,{css:({ ["color"] : "#6C63FF" }),size:28},),jsx(RadixThemesText,{as:"p",css:({ ["fontSize"] : "1.4em", ["fontWeight"] : "bold", ["color"] : "#6C63FF" })},"RAG Copilot")),jsx(RadixThemesFlex,{css:({ ["flex"] : 1, ["justifySelf"] : "stretch", ["alignSelf"] : "stretch" })},),jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",direction:"row",gap:"6"},jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/"},"Home")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/upload"},"Upload")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/chat"},"Chat")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/history"},"History")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/about"},"About")))),jsx(RadixThemesFlex,{align:"center",className:"rx-Stack",css:({ ["padding"] : "4em", ["width"] : "100%" }),direction:"column",gap:"6"},jsx(RadixThemesHeading,{css:({ ["color"] : "#1a1a2e" }),size:"8"},"\ud83d\udcdc Chat History"),jsx(RadixThemesText,{as:"p",css:({ ["color"] : "gray" })},"All your previous questions and answers."),jsx(Flex_962ae20dc3c84b608afb416f93cbd566,{},)),jsx(RadixThemesBox,{css:({ ["width"] : "100%", ["padding"] : "3em 4em", ["background"] : "#1a1a2e" })},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["width"] : "100%" }),direction:"column",gap:"6"},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["width"] : "100%", ["alignItems"] : "start" }),direction:"row",gap:"3"},jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["alignItems"] : "start" }),direction:"column",gap:"2"},jsx(RadixThemesText,{as:"p",css:({ ["fontWeight"] : "bold", ["fontSize"] : "1.2em", ["color"] : "white" })},"\ud83e\udd16 RAG Copilot"),jsx(RadixThemesText,{as:"p",css:({ ["color"] : "gray", ["fontSize"] : "0.9em" })},"AI-powered document search and knowledge retrieval chatbot.")),jsx(RadixThemesFlex,{css:({ ["flex"] : 1, ["justifySelf"] : "stretch", ["alignSelf"] : "stretch" })},),jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["alignItems"] : "start" }),direction:"column",gap:"2"},jsx(RadixThemesText,{as:"p",css:({ ["fontWeight"] : "bold", ["color"] : "white" })},"Quick Links"),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/"},"Home")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/upload"},"Upload")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/chat"},"Chat")),jsx(RadixThemesLink,{asChild:true,css:({ ["color"] : "gray", ["&:hover"] : ({ ["color"] : "var(--accent-8)" }) })},jsx(ReactRouterLink,{to:"/history"},"History"))),jsx(RadixThemesFlex,{css:({ ["flex"] : 1, ["justifySelf"] : "stretch", ["alignSelf"] : "stretch" })},),jsx(RadixThemesFlex,{align:"start",className:"rx-Stack",css:({ ["alignItems"] : "start" }),direction:"column",gap:"2"},jsx(RadixThemesText,{as:"p",css:({ ["fontWeight"] : "bold", ["color"] : "white" })},"Contact"),jsx(RadixThemesText,{as:"p",css:({ ["color"] : "gray" })},"\ud83d\udce7 latheeshroy1@gmail.com"),jsx(RadixThemesText,{as:"p",css:({ ["color"] : "gray" })},"\ud83d\udc19 "))),jsx(RadixThemesSeparator,{css:({ ["borderColor"] : "gray" }),size:"4"},),jsx(RadixThemesText,{as:"p",css:({ ["color"] : "gray", ["fontSize"] : "0.85em", ["textAlign"] : "center" })},"\u00a9 2026 RAG Copilot. All rights reserved.")))),jsx("title",{},"ReflexRag | History"),jsx("meta",{content:"favicon.ico",property:"og:image"},))
+  )
+}
